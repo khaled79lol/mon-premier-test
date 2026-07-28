@@ -1,6 +1,6 @@
 x=int(input("donner un entier pour calculer son factorielle ="))
 
-while(!(5<=x<=15)) :
+while not (5<=x<=15) :
   x=int(input("donner un entier pour calculer son factorielle ="))
 return(fact(x))
 
